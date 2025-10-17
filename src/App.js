@@ -3,6 +3,7 @@ import Navbar from "./components/Navbar";
 import Home from "./components/Home";
 import Escola from "./components/Escola";
 import SobreMim from "./components/SobreMim";
+import Footer from "./components/Footer";
 import "./index.css";
 
 export default function App() {
@@ -12,6 +13,7 @@ export default function App() {
             <Home />
             <Escola />
             <SobreMim />
+            <Footer/>
         </div>
     );
 }
